@@ -72,3 +72,6 @@ personajes de otras obras.
 VERSIÓN 0.16: TEMPO y KIMERA (mallas, pinturas, caras, alas, máscaras y útiles),
 retratos, iconos y fondos del menú, hechos por código para FIGURE ROYALE con las
 mismas condiciones. Diseños originales; no representan personajes de otras obras.
+
+VERSIÓN 0.17: pantalla de carga, árbitro, plaza de rivales y vuelta a la partida
+son trabajo propio para este proyecto. No se añaden recursos de terceros.
