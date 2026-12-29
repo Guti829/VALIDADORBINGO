@@ -1,0 +1,74 @@
+Modelo fuente: Open Source Action Figure with 70 Points of Articulation
+(aka Dexter) y Blank_head.obj
+Autor: Jason Welsh (jasonwelsh)
+Fuente: https://www.thingiverse.com/thing:116571
+Licencia: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Cambios para FIGURE ROYALE V04: se eliminaron duplicados de hombros,
+se sustituyó el rostro por la cabeza neutra original del mismo autor,
+se reorganizaron las piezas en pivotes rígidos, se redujo la densidad de
+la geometría, se reajustó la escala y se aplicó un material mate sin textura.
+Se añadieron animaciones, una escena de entrenamiento, controles y un
+bláster de prueba originales para este proyecto.
+
+Estos cambios son una adaptación del modelo de Jason Welsh bajo CC BY 4.0.
+Conserva este crédito al redistribuirlo.
+
+V0.5 conserva el GLB y el .blend originales de la adaptación V04.
+Se actualizaron la biblioteca de animaciones y el controlador de juego.
+
+V0.6 conserva la malla y revisa exclusivamente los clips y la locomoción.
+
+FASE 2: adaptación de la misma geometría a Skeleton3D, pesos rígidos de un hueso por vértice, combinación de superficies, clips de locomoción direccionales y AnimationTree. Modelo fuente intacto; no se añadió un personaje sustituto.
+
+FASE 3: misma geometría FR-01 y esqueleto de fase 2, 14 nuevos clips de parte superior, accesorios originales ficticios de energía NOVA/ORBIT, máquina de estados superior y prácticas de animación.
+
+FASE 3B: postura baja de preparación y apuntado, 8 ciclos de avance direccional en mira y revisión de agarres del mismo FR-01. Geometría y jerarquía del esqueleto preservadas.
+
+FASE 4: diez nuevas animaciones de partida para la misma adaptación FR-01, paracaídas estilizado original, compañero basado en la misma malla, prototipo de estados y reanimación.
+
+FASE 4B: movimientos de muñeca y dedos en el mismo esqueleto y malla originales, perfiles procedurales individuales, animaciones pulidas y laboratorio editable.
+
+FASE 1: daño mecánico modular sobre el modelo original.
+Efectos WAV generados por scripts/generate_sfx.py.
+
+FASE 2: piezas físicas procedentes de la malla y esqueleto FR-01 original.
+
+FASES 3/4: recuperación, tintes y accesorios originales sobre el FR-01.
+
+PARTIDA 3 CONTRA 3: arena, bots, HUD, shaders, efectos y armas originales sobre
+la misma adaptación FR-01. Sonidos y música sintetizados por
+scripts/partida/generar_sonidos.py. Tipografía Barlow Condensed (Jeremy Tribby),
+SIL Open Font License 1.1: https://openfontlicense.org
+
+BATTLE ROYALE Y OPTIMIZACIÓN: escenarios, objetos, botín e interfaz originales.
+Los niveles de detalle (assets/fr01_niveles.res) y el icono derivan de la misma
+adaptación FR-01 de Jason Welsh, bajo CC BY 4.0.
+
+DIRECCIÓN VISUAL V2: materiales, carteles, efectos e iconos dibujados por código
+para FIGURE ROYALE (Godot/tools/*.py), sin recursos de terceros. Rotulado con
+Barlow Condensed (SIL Open Font License). La figura FR-01 conserva su geometría,
+esqueleto y proporciones; cambian sus materiales y su contorno.
+
+VERSIÓN 3: armaduras de figuras, lanzadores, dispositivos, cajas, módulos, iconos
+y sonidos originales, generados por código para FIGURE ROYALE
+(Godot/scripts/partida/modelos_*.gd, figuras.gd, generar_sonidos_v3.py y
+Godot/tools/iconos.py), sin recursos de terceros. Las figuras nuevas llevan esas
+armaduras sobre la adaptación FR-01 de Jason Welsh (CC BY 4.0), con la misma
+geometría y esqueleto.
+
+VERSIÓN 4: mallas, pinturas y caras de RIVET, BOUNCE, BRICK, SHADE, FLUX, INK,
+PATCH, TITAN, SHIFT y DRAK esculpidas por código para FIGURE ROYALE
+(Godot/tools/escultor/). Usan el esqueleto de la adaptación FR-01 de Jason Welsh
+(CC BY 4.0). FR-01 conserva su malla; se añade una pintura propia. Cartones,
+viñetas, complementos y sombreados originales, sin recursos de terceros.
+
+VERSIÓN 0.15: mallas, pinturas y caras de CHIRIPA, CENIT, MOHO y MONZÓN, objetos,
+trozos y piezas nuevas de los mapas, hechos por código para FIGURE ROYALE con las
+mismas condiciones. Son figuras originales inspiradas en géneros; no representan
+personajes de otras obras.
+
+VERSIÓN 0.16: TEMPO y KIMERA (mallas, pinturas, caras, alas, máscaras y útiles),
+retratos, iconos y fondos del menú, hechos por código para FIGURE ROYALE con las
+mismas condiciones. Diseños originales; no representan personajes de otras obras.
